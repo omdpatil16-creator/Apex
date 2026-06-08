@@ -1,0 +1,6 @@
+{
+  "name": "Apex Real Estate",
+  "description": "Dark theme real estate agency website with red gradients, property listings, and agent profiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
